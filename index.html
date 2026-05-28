@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学習空間 向日教室 | 主体性を育てる自立学習塾</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: #333333;
+            background-color: #fafafa;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .feature-card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            background-color: white;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        /* シミュレーターのスタイル */
+        .simulator-container {
+            background-color: #fffdf9;
+            border: 2px solid #e6dfd3;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+        }
+        .btn-toggle {
+            background-color: #ffffff;
+            border: 2px solid #2a5298;
+            color: #2a5298;
+            font-weight: 500;
+            padding: 12px 24px;
+            transition: all 0.3s;
+        }
+        .btn-toggle.active {
+            background-color: #2a5298;
+            color: #ffffff;
+        }
+        .prescription-box {
+            background-color: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 25px;
+        }
+        .badge-custom {
+            font-size: 0.9rem;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-weight: 500;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+        .badge-parent { background-color: #e3f2fd; color: #0d47a1; }
+        .badge-student { background-color: #e8f5e9; color: #1b5e20; }
+        .badge-philosophy { background-color: #fff3e0; color: #e65100; }
+        
+        .btn-line {
+            background-color: #06C755;
+            color: white;
+            font-weight: bold;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            transition: background-color 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-line:hover {
+            background-color: #05b04b;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ヘッダー -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">学習空間 向日教室</a>
+            <button class="navbar-collapse"></button>
+            <span class="navbar-text fw-medium d-none d-md-inline">
+                【少人数制】自立学習・主体性を育てる個別指導
+            </span>
+        </div>
+    </nav>
+
+    <!-- メインビジュアル -->
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">自分で解く。だから、伸びる。</h1>
+            <p class="lead mb-4">手取り足取り教える過保護な指導はいたしません。<br>子供が自立し、自ら問題に立ち向かう「態度」を育てる場所です。</p>
+            <a href="#simulator" class="btn btn-warning btn-lg fw-bold px-4 py-3 shadow">我が子の「自立学習処方箋」を試す</a>
+        </div>
+    </header>
+
+    <!-- 塾の特徴 -->
+    <section class="container my-5 py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">当塾の3つの教育思想</h2>
+            <p class="text-muted">私たちは、ただの「点数アップ」の先にある、一生モノの自立力を目指します。</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 p-4 feature-card">
+                    <h4 class="fw-bold text-primary mb-3">① 解き直しの徹底</h4>
+                    <p class="text-muted mb-0">「分かった」で終わらせず、解説を隠して「自力で解き直す（リ・ソルビング）」時間を最も重視します。</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4 feature-card">
+                    <h4 class="fw-bold text-primary mb-3">② データ駆動型の分析</h4>
+                    <p class="text-muted mb-0">地域の中学校のテスト傾向と生徒の学習ログを徹底分析し、感覚に頼らないロジカルな学習ルートを設計します。</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4 feature-card">
+                    <h4 class="fw-bold text-primary mb-3">③ 思想のすり合わせ</h4>
+                    <p class="text-muted mb-0">依存心を取り除く塾です。そのため、「答えだけ教えてほしい」という過保護なご要望にはお応えできません。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 自立学習処方箋シミュレーター -->
+    <section id="simulator" class="container my-5 py-5 bg-light rounded-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-9 col-md-11">
+                <div class="text-center mb-4">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill mb-2">地域限定公開ツール</span>
+                    <h2 class="fw-bold">スマホで10秒：自立学習処方箋シミュレーター</h2>
+                    <p class="text-muted small">
+                        お子様の「今の定期テストの点数帯」と「最も近いお悩み」を選択してください。<br>
+                        今日から家庭と塾で実践すべき具体的な「処方箋」がその場で発行されます。
+                    </p>
+                </div>
+
+                <div class="simulator-container">
+                    <!-- ステップ1: 点数選択 -->
+                    <div class="mb-4">
+                        <label class="form-label fw-bold mb-2">💡 ステップ1：直近のテストの点数帯を選んでください</label>
+                        <div class="d-flex gap-2">
+                            <button type="button" class="btn btn-toggle flex-fill active" id="btn-score-low" onclick="setScore('low')">60点未満</button>
+                            <button type="button" class="btn btn-toggle flex-fill" id="btn-score-mid" onclick="setScore('mid')">60点〜79点</button>
+                        </div>
+                    </div>
+
+                    <!-- ステップ2: お悩み選択 -->
+                    <div class="mb-4">
+                        <label class="form-label fw-bold mb-2" id="label-issue">💡 ステップ2：最も近いお子様の状態を選んでください</label>
+                        <select class="form-select form-select-lg" id="select-issue" onchange="updatePrescription()">
+                            <!-- JavaScriptで動的に生成 -->
+                        </select>
+                    </div>
+
+                    <!-- 処方箋出力エリア -->
+                    <div class="prescription-box animate-fade">
+                        <div class="text-center border-bottom pb-3 mb-3">
+                            <h4 class="fw-bold text-dark mb-1" id="presc-title">【処方箋：計画失調タイプ】</h4>
+                            <p class="text-danger small fw-bold mb-0" id="presc-symptom">「テスト前日までワークが終わらず、徹夜で答えを写して提出している」</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="badge-custom badge-parent">🏠 家庭での『即効』処方箋（親の行動・声かけ）</span>
+                            <p class="ps-2 text-secondary" id="presc-parent">「勉強しなさい」を禁止。「今日提出するワークのページ数だけ一緒に数えよう」と声をかけ、量を視覚化させてください。</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="badge-custom badge-student">📝 塾での『具体アクション』（本人の行動）</span>
+                            <p class="ps-2 text-secondary" id="presc-student">塾に来たらまず、今日やるワークのページを開いて机の右側に置く。終わったら左側に移す。これだけを徹底する。</p>
+                        </div>
+
+                        <div class="pt-2 border-top">
+                            <span class="badge-custom badge-philosophy">📢 当塾の思想（スクリーニング）</span>
+                            <p class="ps-2 text-muted small mb-0" id="presc-philosophy">当塾は手取り足取り指示を出す塾ではありません。まずは自分の「残タスク」を直視することから自立が始まります。受け身の学習を求めるお子様には向いていません。</p>
+                        </div>
+                    </div>
+
+                    <!-- LINEお裾分けボタン -->
+                    <div class="text-center mt-4">
+                        <a href="#" id="line-share-btn" target="_blank" class="btn-line shadow-sm">
+                            LINEでお友達に教える（お裾分け）
+                        </a>
+                        <p class="text-muted small mt-2">※ボタンを押すとLINEが立ち上がり、この診断結果を悩んでいるママ友へ簡単に転送できます。</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold">学習空間 向日教室</p>
+            <p class="small text-muted mb-0">&copy; 2026 学習空間 向日教室. All Rights Reserved. (Designed for Self-Directed Learning)</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript ロジック -->
+    <script>
+        // データベースの定義
+        const db = {
+            low: [
+                {
+                    id: "A_01",
+                    issueText: "テスト前日に徹夜する・ワークが終わらない",
+                    title: "【処方箋：計画失調タイプ】",
+                    symptom: "「テスト前日までワークが終わらず、徹夜で答えを写して提出している」",
+                    parent: "「勉強しなさい」を禁止。「今日提出するワークのページ数だけ一緒に数えよう」と声をかけ、量を視覚化させてください。",
+                    student: "塾に来たらまず、今日やるワークのページを開いて机の右側に置く。終わったら左側に移す。これだけを徹底する。",
+                    philosophy: "当塾は手取り足取り指示を出す塾ではありません。まずは自分の「残タスク」を直視することから自立が始まります。受け身の学習を求めるお子様には向いていません。",
+                    shareText: "テスト前に徹夜する子は、計画ではなく「量」が見えていません。親は「勉強しなさい」を「ワークの残りページを一緒に数えよう」に変えてみてください。まずは自分の残タスクを直視することが自立の第一歩です。詳細はこちら："
+                },
+                {
+                    id: "A_02",
+                    issueText: "丸付けして終わり・同じ問題をすぐ間違える",
+                    title: "【処方箋：解き直し不足タイプ】",
+                    symptom: "「ワークは1周やって提出しているのに、テストになると全く同じ問題で間違える」",
+                    parent: "赤ペンでの丸付けを褒めないでください。「バツの横に青ペンで自力で解き直した形跡」があるかだけを一緒に確認してください。",
+                    student: "間違えた問題に「×」をつけたら、解説を読んだ後、解説を隠して真っ白なノートにもう一度自力で解く。解けたら「○」を上書きする。",
+                    philosophy: "分からないことを恥じる必要はありません。しかし、「分かったつもり」で素通りする態度は、当塾では厳しく指導します。",
+                    shareText: "ワークを1周しても点数が取れない原因は「丸付けして満足」しているから。親は「赤ペン」ではなく「青ペンでの解き直し跡」を探してください。解説を隠して自力で解き直す環境を当塾では徹底しています。詳細はこちら："
+                }
+            ],
+            mid: [
+                {
+                    id: "B_01",
+                    issueText: "ノートまとめばかりして点数が伸びない",
+                    title: "【処方箋：インプット偏重タイプ】",
+                    symptom: "「教科書やノートを綺麗にまとめたり、ずっと眺めて勉強しているのに点数が伸びない」",
+                    parent: "インプット（暗記）は十分です。家では「これどういう意味？」とお母様が質問役になり、子供に説明（アウトプット）させてください。",
+                    student: "覚えた単語や公式は、裏紙に「2分間で覚えているだけ書き出す」テストを自分でやる。見る時間を減らし、書く時間を倍にする。",
+                    philosophy: "綺麗なノート作りは自己満足です。当塾では、泥臭く「自分の頭から絞り出す（出力）」作業こそが本当の勉強だと定義します。",
+                    shareText: "ノートを綺麗にまとめるだけで満足していませんか？点数が伸び悩む子は「見る」時間を減らし、「裏紙に隠して書き出す」時間を倍にすべきです。親は「これママに説明してみて？」と質問役になってみてください。詳細はこちら："
+                },
+                {
+                    id: "B_02",
+                    issueText: "テストになると時間が足りなくなる",
+                    title: "【処方箋：出力スピード不足タイプ】",
+                    symptom: "「時間は足りなかったけれど、家で落ち着いて解き直したら全問解けた」",
+                    parent: "家での勉強時、スマホのタイマーを机に置き、すべてのワークを「1問3分」などの時間制限付きで解かせてください。",
+                    student: "ワークを解く時、ページの上の余白に「開始時間」と「目標終了時間」を自分で1分単位でメモしてから解き始める。",
+                    philosophy: "本番で時間が足りないのは、日頃から「時間を忘れてのんびり」解いているからです。当塾の自習室は常に本番と同じ緊張感を提供します。",
+                    shareText: "家で解けるのに本番で時間が足りない原因は、日頃の「のんびり学習」にあります。すべての勉強に1分単位のタイマーを設定してください。当塾の自習室では、常に時間を意識したスピード訓練を課しています。詳細はこちら："
+                }
+            ]
+        };
+
+        let currentScore = 'low';
+
+        // 初期化
+        window.onload = function() {
+            setScore('low');
+        };
+
+        function setScore(score) {
+            currentScore = score;
+            
+            // ボタンの選択状態の切り替え
+            document.getElementById('btn-score-low').classList.toggle('active', score === 'low');
+            document.getElementById('btn-score-mid').classList.toggle('active', score === 'mid');
+            
+            // セレクトボックスの中身を入れ替え
+            const select = document.getElementById('select-issue');
+            select.innerHTML = '';
+            
+            db[score].forEach((item, index) => {
+                const opt = document.createElement('option');
+                opt.value = index;
+                opt.innerText = item.issueText;
+                select.appendChild(opt);
+            });
+            
+            updatePrescription();
+        }
+
+        function updatePrescription() {
+            const select = document.getElementById('select-issue');
+            const index = select.value;
+            if(index === "") return;
+            
+            const data = db[currentScore][index];
+            
+            // 画面のテキスト更新
+            document.getElementById('presc-title').innerText = data.title;
+            document.getElementById('presc-symptom').innerText = data.symptom;
+            document.getElementById('presc-parent').innerText = data.parent;
+            document.getElementById('presc-student').innerText = data.student;
+            document.getElementById('presc-philosophy').innerText = data.philosophy;
+            
+            // LINEシェアボタンのリンク更新
+            const currentUrl = window.location.href;
+            const textToShare = encodeURIComponent(data.shareText + " " + currentUrl);
+            document.getElementById('line-share-btn').href = `https://line.me/R/share?text=${textToShare}`;
+        }
+    </script>
+</body>
+</html>
